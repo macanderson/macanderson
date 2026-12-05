@@ -1,3 +1,27 @@
+```text
+                          *        `                          .-"""-.
+      /\                O  .                             ___ /       \ ___
+     /  \  .                                            (___|         |___)
++    |()|     `             +`      --==*  .     .           \       /.   +
+     |  |                      '                              `-...-'
+    /|  |\
+   /_|__|_\   ██████╗ ██╗  ██╗ █████╗  ██████╗ ███████╗███╗   ██╗
+ `   /**\ +  ██╔═══██╗╚██╗██╔╝██╔══██╗██╔════╝ ██╔════╝████╗  ██║
+      **     ██║   ██║ ╚███╔╝ ███████║██║  ███╗█████╗  ██╔██╗ ██║
+.     *   .  ██║   ██║ ██╔██╗ ██╔══██║██║   ██║██╔══╝  ██║╚██╗██║  `   . `
+             ╚██████╔╝██╔╝ ██╗██║  ██║╚██████╔╝███████╗██║ ╚████║           .
+   .      .   ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═══╝
+      .
+     . +                      o x a g e n . s h      .              ' .
+                    .                                        `       _..
+`      .-.          * '                      .     .               .' .'  `
+      (   )                      _/\_         .      .             |  |
+       `-'  '  +          ~~~~==[_oo_]>           '             '  '. '. '
+       +               .          \/              o       '          ''
+         .                                    `                         '
+      `    .            '   +   '         . .
+```
+
 <div align="center">
 
 <h1>Mac Anderson - Founder & CEO of <a href="https://oxagen.sh">Oxagen</a> creator of <a href="https://github.com/macanderson/stella">Stella</a> and <a href="https://github.com/macanderson/arena">Arena</a></h1>
@@ -11,6 +35,7 @@ Building the infrastructure layer for AI agents. From Los Angeles, CA.
   <img alt="Contributions in the last year" src="https://img.shields.io/badge/Contributions%20last%20year-9%2C000%2B-27272A?style=for-the-badge&labelColor=09090B">
   <img alt="Peak day" src="https://img.shields.io/badge/Peak%20day-396%20commits-27272A?style=for-the-badge&labelColor=09090B">
   <a href="https://github.com/sponsors/macanderson"><img alt="Sponsor Mac Anderson" src="https://img.shields.io/badge/Sponsor%20Mac%20Anderson-27272A?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=09090B"></a>
+  <a href="https://www.viberank.app/profile/macanderson"><img alt="viberank" src="https://www.viberank.app/api/badge/macanderson"></a>
 
 </p>
 
